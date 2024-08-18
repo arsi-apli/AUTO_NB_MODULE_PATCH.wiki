@@ -102,6 +102,22 @@ I created a standard maven NBM module and configured the nbm-maven-plugin to inc
 
 Again, the targetPath must contain a directory with the exact same name as the original module
 
+## New editor's tab control Actions NBM module
+
+In the first step, I added my code to the org.netbeans.core.windows.actions.ActionUtils.createDefaultPopupActions(tc) method:
+
+![obrázok](https://github.com/user-attachments/assets/70743634-a6c3-494c-b662-2bc0f5fcf306)
+
+This will add to the menu my actions that are registered in the `Windows/TabOperations` directory.
+
+I made a copy of the original CloseAllButThisAction class and modified the code to close the tabs to the left/right.
+
+And I added their registration:
+
+![obrázok](https://github.com/user-attachments/assets/42eb84f0-7256-490f-b57a-9e575784d214)
+
+
+
 
 
 
