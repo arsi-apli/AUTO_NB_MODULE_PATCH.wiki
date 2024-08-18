@@ -90,6 +90,8 @@ And I redirected the generated JARs to the NBM module, which will be described i
 ![obrázok](https://github.com/user-attachments/assets/3a5725ee-7bc3-443b-8b58-5c0a20e0c790)
 
 
+***
+_Remark. When modifying the code, avoid Atl-Shift-F, it is a good idea to manually move the new imports completely to the beginning. The main ANB code changes only minimally between versions, but to keep your patch working as long as possible you need to keep it as simple as possible..._
 
 
 
