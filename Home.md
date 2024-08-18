@@ -18,7 +18,7 @@ If you don't want to compile it, you can also use the original version. But my v
 
 `Module has friend dependency on org.netbeans.modules.java.hints but is not listed as a friend.`
 
-`vs`
+_vs_
 
 `Module has friend dependency on org.netbeans.modules.java.hints but is not listed as a friend.`<br/>
 `Add the following lines to the plugin configuration:`<br/>
@@ -39,7 +39,7 @@ If you don't want to compile it, you can also use the original version. But my v
 `Project uses classes from transitive module org.netbeans.api:org-openide-io:jar:RELEASE126-ZAPLI1 which will not be accessible at runtime.`<br/>
 `To fix the problem, add this module as direct dependency. For OSGi bundles that are supposed to be wrapped in NetBeans modules, use the useOSGiDependencies=false parameter`<br/>
 
-`vs`
+_vs_
 
 `Project uses classes from transitive module org.netbeans.api:org-openide-io:jar:RELEASE126-ZAPLI1 which will not be accessible at runtime.`<br/>
 `To fix the problem, add this module as direct dependency. For OSGi bundles that are supposed to be wrapped in NetBeans modules, use the useOSGiDependencies=false parameter`<br/>
