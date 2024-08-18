@@ -10,7 +10,7 @@ The search  and the analysis of ANB code is a topic in itself. For me, good old 
 To make some sense of this, my example will add the feature I miss the most in the ANB editor's tab control.
 ![obrázok](https://github.com/user-attachments/assets/fa23263a-c67a-41be-ae4a-a1765443e12f)
 
-## nbm-maven-plugin
+### nbm-maven-plugin
 The example uses my modified version of nbm-maven-plugin. 
 You can find it here: https://github.com/arsi-apli/netbeans-mavenutils-nbm-maven-plugin/tree/14.3-ZAPLI1
 
@@ -49,6 +49,41 @@ If you don't want to compile it, you can also use the original version. But my v
   `<artifactId>org-openide-io</artifactId>`<br/>
   `<version>${netbeans.version}</version>`<br/>
 `</dependency>`<br/>
+
+***
+
+In addition, there are a few modifications so that I can compile and run my Scada system. I am currently using RELEASE130 and Java 1.8
+
+## Creating a JAR with modified classes
+First I made a new jar maven project,which is named org-netbeans-core-windows-patch-impl
+
+I added the maven-dependency-plugin to the maven configuration and configured it to download the file I want to edit.
+
+![obrázok](https://github.com/user-attachments/assets/b89f0103-23ec-421e-9f03-0158b7bd9dd6)
+
+I added the necessary dependencies and ran the first compilation.. It downloads the source file.
+
+In order for our modified code to work on every RELEASE ANB, we need to create a patch from our modifications.
+
+Important! Before you start editing the code, disable automatic formatting and remove unussed imports in ANB settings
+
+![obrázok](https://github.com/user-attachments/assets/d0e9b297-8821-41d9-92b9-3b43bba5149c)
+
+**and commit the original version of the source file..**
+
+I made edits to the source code and saved them.
+
+Finally I created a patch and saved it to `src/main/patches`
+
+![obrázok](https://github.com/user-attachments/assets/981bee3c-edec-407d-b80a-d4e15071da8e)
+
+**And remember that every run of the compilation will erase your modifications in the source file!!!**
+
+Finally I added the maven-patch-plugin and configured it..
+
+![obrázok](https://github.com/user-attachments/assets/c031c449-f9e7-403e-b48f-2eea2ca756e1)
+
+
 
 
 
