@@ -54,6 +54,13 @@ If you don't want to compile it, you can also use the original version. But my v
 
 In addition, there are a few modifications so that I can compile and run my Scada system. I am currently using RELEASE130 and Java 1.8
 
+## parent pom
+
+Configure the correct versions here:
+
+![obrázok](https://github.com/user-attachments/assets/2985be6b-ed1c-4dbb-86bf-5fe9d0695828)
+
+
 ## Creating a JAR with modified classes
 First I made a new jar maven project,which is named org-netbeans-core-windows-patch-impl
 
