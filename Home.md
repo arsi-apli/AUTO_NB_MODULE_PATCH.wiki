@@ -94,6 +94,15 @@ And I redirected the generated JARs to the NBM module, which will be described i
 _Remark. When modifying the code, avoid Atl-Shift-F, it is a good idea to manually move the new imports completely to the beginning. The main ANB code changes only minimally between versions, but to keep your patch working as long as possible you need to keep it as simple as possible..._
 
 
+## Creating a NBM module with patched JAR
+
+I created a standard maven NBM module and configured the nbm-maven-plugin to include my module patch.
+
+![obrázok](https://github.com/user-attachments/assets/7b562190-a8c1-47e8-9c3c-731b58789fb1)
+
+Again, the targetPath must contain a directory with the exact same name as the original module
+
+
 
 
 
