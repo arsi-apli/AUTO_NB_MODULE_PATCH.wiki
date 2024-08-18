@@ -83,6 +83,13 @@ Finally I added the maven-patch-plugin and configured it..
 
 ![obrázok](https://github.com/user-attachments/assets/c031c449-f9e7-403e-b48f-2eea2ca756e1)
 
+And I redirected the generated JARs to the NBM module, which will be described in the next section. 
+
+**It is important that the JAR file is named exactly like the original module file we are modifying.**
+
+![obrázok](https://github.com/user-attachments/assets/3a5725ee-7bc3-443b-8b58-5c0a20e0c790)
+
+
 
 
 
