@@ -107,7 +107,7 @@ I created a standard maven NBM module and configured the nbm-maven-plugin to inc
 
 ![obrázok](https://github.com/user-attachments/assets/7b562190-a8c1-47e8-9c3c-731b58789fb1)
 
-Again, the targetPath must contain a directory with the exact same name as the original module
+Again, the targetPath must contain a directory with the exact same name as the original module and the cluster needs to be set to the same one in which the original module is.
 
 ## New editor's tab control Actions NBM module
 
